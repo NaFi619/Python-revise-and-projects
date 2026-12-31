@@ -1,21 +1,38 @@
 {
  "started": "2026-12-31",
- "xp": 0,
+ "xp": 10,
  "combo": 0,
- "done": {},
+ "done": {
+  "print": {
+   "on": "2026-12-31",
+   "xp": 10,
+   "first": false
+  }
+ },
  "minis": {},
  "quiz": {
   "print": false
  },
  "tries": {
-  "print": 1
+  "print": 4
  },
  "peeked": {
   "print": "solution"
  },
- "log": {},
- "badges": {},
- "current": "print",
+ "log": {
+  "2026-12-31": {
+   "lessons": 1,
+   "first": 0,
+   "arena": 0,
+   "minis": 0,
+   "xp": 10
+  }
+ },
+ "badges": {
+  "github": "2026-12-31",
+  "first": "2026-12-31"
+ },
+ "current": "variables",
  "best_arena": 0,
  "settings": {
   "sound": true,
