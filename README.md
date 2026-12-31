@@ -1,10 +1,11 @@
 # My Python journey
 
-2 of 100 lessons and projects finished, 50 XP.
+2 of 100 lessons and projects finished, 90 XP.
 
 ## Mini projects
 
 - [Rocket launch](mini-projects/01_first_steps/rocket-launch.py)
+- [Hero trading cards](mini-projects/01_first_steps/hero-trading-cards.py)
 
 ## Lessons
 

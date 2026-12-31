@@ -1,6 +1,6 @@
 {
  "started": "2026-12-31",
- "xp": 50,
+ "xp": 90,
  "combo": 0,
  "done": {
   "print": {
@@ -19,6 +19,11 @@
    "on": "2026-12-31",
    "xp": 20,
    "first": false
+  },
+  "m_variables": {
+   "on": "2026-12-31",
+   "xp": 40,
+   "first": false
   }
  },
  "quiz": {
@@ -27,7 +32,8 @@
  "tries": {
   "print": 4,
   "m_print": 1,
-  "variables": 3
+  "variables": 3,
+  "m_variables": 2
  },
  "peeked": {
   "print": "solution",
@@ -38,8 +44,8 @@
    "lessons": 2,
    "first": 0,
    "arena": 0,
-   "minis": 1,
-   "xp": 50
+   "minis": 2,
+   "xp": 90
   }
  },
  "badges": {
