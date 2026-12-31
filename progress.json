@@ -3,9 +3,16 @@
  "xp": 0,
  "combo": 0,
  "done": {},
- "quiz": {},
- "tries": {},
- "peeked": {},
+ "minis": {},
+ "quiz": {
+  "print": false
+ },
+ "tries": {
+  "print": 1
+ },
+ "peeked": {
+  "print": "solution"
+ },
  "log": {},
  "badges": {},
  "current": "print",
