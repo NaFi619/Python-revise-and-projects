@@ -17,7 +17,8 @@
   "print": 4
  },
  "peeked": {
-  "print": "solution"
+  "print": "solution",
+  "m_print": "hint"
  },
  "log": {
   "2026-12-31": {

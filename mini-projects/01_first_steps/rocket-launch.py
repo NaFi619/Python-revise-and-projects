@@ -1,0 +1,8 @@
+print("    ^   ")
+print("   / \  ")
+print("  /   \ ")
+print(" |  0  |")
+print(" |     |")
+print(" | PY  |")
+print("/|_____|\")
+print("  ** **")
