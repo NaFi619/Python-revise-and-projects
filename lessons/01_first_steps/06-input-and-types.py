@@ -1,7 +1,6 @@
 name = input("Name: ")
-bith_date = 
-birth_year = int()
-actual = 2030 - birth_year
 
-print(name)
-print(actual)
+birth_date = int(input())
+actual = 2030 - birth_date
+
+print(f"{name} turns {actual} in 2030")
