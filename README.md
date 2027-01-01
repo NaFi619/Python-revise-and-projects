@@ -1,6 +1,6 @@
 # My Python journey
 
-6 of 100 lessons and projects finished, 297 XP.
+6 of 100 lessons and projects finished, 337 XP.
 
 ## Mini projects
 
@@ -9,6 +9,7 @@
 - [Vending machine](mini-projects/01_first_steps/vending-machine.py)
 - [Spy message decoder](mini-projects/01_first_steps/spy-message-decoder.py)
 - [Cinema ticket printer](mini-projects/01_first_steps/cinema-ticket-printer.py)
+- [Silly story machine](mini-projects/01_first_steps/silly-story-machine.py)
 
 ## Lessons
 
