@@ -53,11 +53,12 @@
   "numbers": 14,
   "m_numbers": 2,
   "strings": 10,
-  "m_strings": 2
+  "m_strings": 5
  },
  "peeked": {
   "print": "solution",
-  "m_print": "solution"
+  "m_print": "solution",
+  "m_strings": "hint"
  },
  "log": {
   "2026-12-31": {

@@ -1,4 +1,6 @@
 hidden = "!xNqUzFk wSvIj pEyDbOmCg"
 message = hidden
-print(message[::-1])
-print(len(message))
+code = message[]
+code1 = message[::2]
+print(code)
+print(len(message)//2)
