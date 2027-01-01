@@ -71,7 +71,8 @@
   "strings": 10,
   "m_strings": 24,
   "fstrings": 20,
-  "m_fstrings": 1
+  "m_fstrings": 1,
+  "input": 1
  },
  "peeked": {
   "print": "solution",
