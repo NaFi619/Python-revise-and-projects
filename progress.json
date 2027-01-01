@@ -48,7 +48,8 @@
  },
  "quiz": {
   "print": false,
-  "strings": true
+  "strings": true,
+  "fstrings": false
  },
  "tries": {
   "print": 4,
