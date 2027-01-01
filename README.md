@@ -1,6 +1,6 @@
 # My Python journey
 
-3 of 100 lessons and projects finished, 150 XP.
+3 of 100 lessons and projects finished, 155 XP.
 
 ## Mini projects
 

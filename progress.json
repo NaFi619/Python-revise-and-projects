@@ -1,6 +1,6 @@
 {
  "started": "2026-12-31",
- "xp": 150,
+ "xp": 155,
  "combo": 0,
  "done": {
   "print": {
@@ -37,7 +37,8 @@
   }
  },
  "quiz": {
-  "print": false
+  "print": false,
+  "strings": true
  },
  "tries": {
   "print": 4,
@@ -45,7 +46,8 @@
   "variables": 3,
   "m_variables": 2,
   "numbers": 14,
-  "m_numbers": 2
+  "m_numbers": 2,
+  "strings": 4
  },
  "peeked": {
   "print": "solution",
@@ -64,7 +66,7 @@
    "first": 0,
    "arena": 0,
    "minis": 1,
-   "xp": 60
+   "xp": 65
   }
  },
  "badges": {
