@@ -52,7 +52,8 @@
   "m_variables": 2,
   "numbers": 14,
   "m_numbers": 2,
-  "strings": 10
+  "strings": 10,
+  "m_strings": 2
  },
  "peeked": {
   "print": "solution",
