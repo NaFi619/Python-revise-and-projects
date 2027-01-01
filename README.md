@@ -1,6 +1,10 @@
 # My Python journey
 
-6 of 100 lessons and projects finished, 337 XP.
+7 of 100 lessons and projects finished, 437 XP.
+
+## Projects
+
+- [Bill splitter](projects/bill-splitter/main.py)
 
 ## Mini projects
 
@@ -13,7 +17,7 @@
 
 ## Lessons
 
-- ⬜ First steps: 6/7
+- ✅ First steps: 7/7
 - ⬜ Decisions and loops: 0/7
 - ⬜ Collections: 0/9
 - ⬜ Functions: 0/8
