@@ -1,7 +1,6 @@
 hidden = "!xNqUzFk wSvIj pEyDbOmCg"
-message = hidden
-code = message[14:24]
-code1 = code[::-1]
-code2 = code1[::1]
-print(code2)
-print(len(message)//2)
+decodeing = hidden[::2]
+message = decodeing[::-1]
+print(message)
+size = 
+print(len(message))
