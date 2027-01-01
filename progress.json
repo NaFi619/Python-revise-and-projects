@@ -59,12 +59,14 @@
   "numbers": 14,
   "m_numbers": 2,
   "strings": 10,
-  "m_strings": 24
+  "m_strings": 24,
+  "fstrings": 18
  },
  "peeked": {
   "print": "solution",
   "m_print": "solution",
-  "m_strings": "hint"
+  "m_strings": "hint",
+  "fstrings": "hint"
  },
  "log": {
   "2026-12-31": {
