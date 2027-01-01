@@ -1,6 +1,6 @@
 # My Python journey
 
-4 of 100 lessons and projects finished, 215 XP.
+5 of 100 lessons and projects finished, 235 XP.
 
 ## Mini projects
 
@@ -11,7 +11,7 @@
 
 ## Lessons
 
-- ⬜ First steps: 4/7
+- ⬜ First steps: 5/7
 - ⬜ Decisions and loops: 0/7
 - ⬜ Collections: 0/9
 - ⬜ Functions: 0/8
