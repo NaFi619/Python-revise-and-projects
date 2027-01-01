@@ -1,8 +1,14 @@
 # Bill splitter
 bill = float(input("Bill: "))
 tip = float(input("Tip: "))
-tip_percentage = tip / 100
-blanace = bill * tip_percentage
-split = balance / 4
+people = int(input("People: "))
 
-print(f'bill of {bill}, a {tip}% tip and 4 people.')
+tip_percentage = tip / 100
+balance = bill * tip_percentage
+actual_balance = balance + tip_percentage
+split = balance / people
+
+print(f"Bill: {bill:.2f}")
+print(f"Add {tip:.0f}% tip: {balance:.2f}")
+print(f"Split by {people} people")
+print(f"Each pays: {split:.2f}")
