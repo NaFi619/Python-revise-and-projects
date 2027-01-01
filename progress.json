@@ -1,6 +1,6 @@
 {
  "started": "2026-12-31",
- "xp": 155,
+ "xp": 175,
  "combo": 0,
  "done": {
   "print": {
@@ -14,6 +14,11 @@
    "first": false
   },
   "numbers": {
+   "on": "2027-01-01",
+   "xp": 20,
+   "first": false
+  },
+  "strings": {
    "on": "2027-01-01",
    "xp": 20,
    "first": false
@@ -47,7 +52,7 @@
   "m_variables": 2,
   "numbers": 14,
   "m_numbers": 2,
-  "strings": 4
+  "strings": 10
  },
  "peeked": {
   "print": "solution",
@@ -62,18 +67,18 @@
    "xp": 90
   },
   "2027-01-01": {
-   "lessons": 1,
+   "lessons": 2,
    "first": 0,
    "arena": 0,
    "minis": 1,
-   "xp": 65
+   "xp": 85
   }
  },
  "badges": {
   "github": "2026-12-31",
   "first": "2026-12-31"
  },
- "current": "strings",
+ "current": "fstrings",
  "best_arena": 0,
  "settings": {
   "sound": true,
