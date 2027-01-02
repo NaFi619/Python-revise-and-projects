@@ -1,7 +1,7 @@
 {
  "started": "2026-12-31",
- "xp": 437,
- "combo": 0,
+ "xp": 458,
+ "combo": 1,
  "done": {
   "print": {
    "on": "2026-12-31",
@@ -37,6 +37,11 @@
    "on": "2027-01-01",
    "xp": 100,
    "first": false
+  },
+  "booleans": {
+   "on": "2027-01-02",
+   "xp": 21,
+   "first": true
   }
  },
  "minis": {
@@ -89,7 +94,8 @@
   "m_fstrings": 1,
   "input": 4,
   "m_input": 2,
-  "p_bill": 6
+  "p_bill": 6,
+  "booleans": 1
  },
  "peeked": {
   "print": "solution",
@@ -111,14 +117,22 @@
    "arena": 0,
    "minis": 4,
    "xp": 347
+  },
+  "2027-01-02": {
+   "lessons": 1,
+   "first": 1,
+   "arena": 0,
+   "minis": 0,
+   "xp": 21
   }
  },
  "badges": {
   "github": "2026-12-31",
   "first": "2026-12-31",
-  "ch0": "2027-01-01"
+  "ch0": "2027-01-01",
+  "streak3": "2027-01-02"
  },
- "current": "booleans",
+ "current": "ifelse",
  "best_arena": 0,
  "settings": {
   "sound": true,
